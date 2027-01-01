@@ -1,0 +1,9 @@
+{
+    "name": "RunRetry",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/addie-cat/RunRetry",
+    "description": "Try again after losing your last life.",
+    "dependencies": [
+        "API_dev-API-2.24.1"
+    ]
+}
